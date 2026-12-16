@@ -1,0 +1,11 @@
+{
+    "name": "nexabank",
+    "version": "1.0.0",
+    "description": "Banking Management System",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "test": "node --test"
+    }
+}
